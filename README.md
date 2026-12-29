@@ -10,13 +10,17 @@ Plume 是一个 macOS 菜单栏英文输入助手。在任意应用中按快捷�
 
 支持 macOS 14 及以上版本，兼容 Apple Silicon 和 Intel。使用 Swift、AppKit 和 SwiftUI 开发。
 
-## 试写一句
+<p align="center">
+  <img src="docs/screenshots/mixed-input.png" width="518" alt="Plume 中英混写示例，将 he don't know how to 申请 a refund 改为 He doesn't know how to apply for a refund.，并解释主谓一致和动词搭配。">
+</p>
 
-| | 示例 |
-| --- | --- |
-| 输入 | he don't know how to 申请 a refund |
-| 建议 | **He doesn't** know how to **apply for** a refund. |
-| 讲解 | 主语 he 是第三人称单数，否定形式用 doesn't。表达“申请退款”时，apply 后面要加 for。 |
+## 看懂每一次修改
+
+输入 `I look forward to hear from you.`，按 **Tab** 查看建议。Plume 会标出 **hearing**，并用中文解释改动。你可以再按一次 **Tab** 接受，也可以保留原句。
+
+<p align="center">
+  <img src="docs/screenshots/english-correction.png" width="518" alt="Plume 英文校正浮窗，高亮 hearing，显示中文释义、语法讲解及忽略和接受按钮。">
+</p>
 
 打字和停顿不会触发请求。校正、翻译和讲解在同一次请求中完成，接受或撤销建议不会再次调用模型。实际输出取决于所选模型。
 
