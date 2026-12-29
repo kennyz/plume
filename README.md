@@ -22,7 +22,7 @@ Plume 是一个 macOS 菜单栏英文输入助手。在任意应用中按快捷�
 
 ## 开始使用
 
-1. 从 [Releases](https://github.com/kennyz/plume/releases/latest) 下载并解压通用版，或使用 Xcode 从源码构建。公开预编译包采用 ad hoc 签名，未经 Apple 公证，macOS 可能阻止直接打开。
+1. 从 [Releases](https://github.com/kennyz/plume/releases/latest) 下载通用版 ZIP，解压后将 Plume.app 拖入“应用程序”，双击打开。公开的 0.3.2 下载包已使用 Developer ID Application 签名，通过 Apple 公证并附带公证票据。若你下载过早期未公证的 0.3.2，请重新下载。
 2. 启动 Plume，填写 OpenAI Chat Completions 兼容接口的地址、模型 ID 和可选的 API Key。点击“测试连接”会发送一条固定英文例句。确认后保存。
 3. 如需自动回填，在 Plume 设置中点“开启辅助功能…”，按 [Apple 的说明](https://support.apple.com/guide/mac-help/allow-accessibility-apps-to-access-your-mac-mh43185/mac) 授权。仅使用剪贴板时可跳过这一步。
 4. 回到目标应用，把光标放在输入框内，按 **⌥ Space** 呼出。点击浮窗右上角齿轮可修改快捷键。也可以左键点击菜单栏羽毛图标切换浮窗，右键打开设置或退出。
